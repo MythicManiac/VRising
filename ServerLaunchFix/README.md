@@ -27,10 +27,8 @@ When installed on a server, this mod does nothing.
 
 ## Limitations
 
-- On first launch of the server, it will likely time out connecting to it, as it
-  has to build the unhollowed DLL cache which is required by mods.
-  - If/when it timeouts, just attempt to re-launch a few times. If the issue
-    persists for more than 4 attempts, reach out on Discord for support.
+- The first launch of the server can take several minutes, as it has to build the
+  unhollowed DLL cache which is required by mods. This also needs a lot of RAM.
 - Does not work on non-NTFS file systems.
 - **The doorstop_config.ini of the server will be overwritten on every launch**
 - **The BepInEx.cfg of the server will be overwritten on every launch**
