@@ -144,8 +144,11 @@ Enabled = false
             foreach (var entry in Directory.GetDirectories(Paths.BepInExRootPath))
             {
                 var name = Path.GetFileName(entry);
+                // The server has a different GameAssembly.dll, so it has to generate its own interop assemblies
+                if (name is "interop" or "unity-libs") continue;
+
                 var destination = Path.Combine(serverBepInExDir, name);
-                if (name is "cache" or "config" or "interop")
+                if (name is "cache" or "config")
                 {
                     RecursiveCopyIfNewer(entry, destination);
                 }
